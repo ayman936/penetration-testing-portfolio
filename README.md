@@ -60,15 +60,6 @@ My assessments follow a structured penetration testing approach inspired by PTES
 - Windows
 - Linux
 
-**Security Tools**
-
-- Nmap
-- Burp Suite
-- Wireshark
-- Gobuster
-- Nikto
-- OWASP ZAP
-
 **Security Domains**
 
 - Web Application Security
