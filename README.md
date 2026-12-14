@@ -33,6 +33,12 @@ The assessment covered:
 - Vulnerability identification and risk evaluation.
 - Security remediation recommendations.
 
+## Security Software Projects
+
+| Project | Description | Materials |
+|---|---|---|
+| HTTPulse v1.2.0 | Python-based HTTP evidence analysis, passive configuration review, reporting, and explicitly scoped diagnostics | [Project overview](./projects/httpulse/README.md) · [Source archive](./projects/httpulse/HTTPulse-v1.2.0-source.zip) |
+
 ## Methodology
 
 My assessments follow a structured penetration testing approach inspired by PTES and OWASP testing methodologies.
